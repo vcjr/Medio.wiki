@@ -11,17 +11,17 @@
             2: {
                 id: 2,
                 username: "Lucas Solo",
-                short_bio: "Far into the milkyway, one day I'll be..."
+                short_bio: "Far into the milky way, one day I'll be..."
             }
             3: {
                 id: 3,
                 username: "Simon Pickard",
-                short_bio: "Holy macoroni I love writing about food."
+                short_bio: "Holy macaroni, I love writing about food."
             },
             4: {
                 id: 4,
                 username: "Peter Stew",
-                short_bio: "If the wolrd was any bigger our brains would've already messed it up."
+                short_bio: "If the worlds was any bigger our brains would've already messed it up."
             }
 
         },
