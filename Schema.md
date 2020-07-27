@@ -22,12 +22,12 @@
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
-## Responses
+## Responses (polymorphic)
 | column name | data type | details |
 |-	          |-	      |-	    |
 | id| integer | primary key, not null |
-| author_id | integer | not null, indexed |
-| story_id | integer | not null |
+| responseable_id | integer | not null, indexed |
+| responseable_type | integer | not null, indexed |
 | body | text | not null |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
