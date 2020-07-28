@@ -153,6 +153,12 @@
         currentUser: {
             id: 1
         }
-    }
+    },
+    ui: {
+        loading: true/false
+    },
+    errors: {
+        login: ["Incorrect Name/Password combination", "Name can't be blank", "Password can't be blank"],
+        storyForm: ["Story title can't blank", "Story body can't be blank"]
 }
 ```
