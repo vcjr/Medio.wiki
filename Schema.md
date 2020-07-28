@@ -5,7 +5,7 @@
 |-	          |-	      |-	    |
 | id| integer | primary key, not null |
 | email | string | indexed, not null, unique |
-| name | string | indexed, not null, unique |
+| name | string | indexed, not null|
 | short_bio | string |   | 
 | password_digest | string | not null |
 | session_token | string | not null, indexed, unique |
