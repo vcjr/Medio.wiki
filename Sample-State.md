@@ -150,9 +150,7 @@
         }
     },
     session: {
-        currentUser: {
             id: 1
-        }
     },
     ui: {
         loading: true/false
