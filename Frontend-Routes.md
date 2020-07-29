@@ -17,7 +17,7 @@ Each route has conditions for when they will run base on how nested they are in 
     * Following author posts
     * Reading List component sidebar
 
-* `/login`
+* `/signin`
   * `SessionForm`
 
 * `/signup`
